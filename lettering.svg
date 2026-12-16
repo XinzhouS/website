@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 466 205">
+  <title>梢へ、</title>
+  <defs>
+    <filter id="grain" x="-5%" y="-8%" width="110%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency=".072 .095" numOctaves="3" seed="28" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="4"/>
+    </filter>
+  </defs>
+  <g filter="url(#grain)" fill="none" stroke="#534269" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 77Q47 74 81 69 M55 20Q58 101 50 175 M53 78Q40 113 12 139 M56 91L79 110"/>
+    <path d="M101 36L114 55 M143 18L141 72 M189 32Q185 41 169 54"/>
+    <path d="M101 81Q104 130 91 176 M101 81Q145 76 182 76Q190 81 183 176Q180 181 160 171"/>
+    <path stroke-width="12.8" d="M106 113Q142 109 173 109 M103 143Q146 140 179 140"/>
+    <path stroke-width="19" d="M233 124C254 112 277 73 291 75S334 123 395 142"/>
+    <path d="M431 149Q441 155 452 174" stroke="#e75a68" stroke-width="17"/>
+  </g>
+</svg>

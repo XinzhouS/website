@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>梢へ、 · 写给乙宗梢的信</title>
+  <meta name="description" content="一本写给乙宗梢与花宫初奈的非官方应援手记。">
+  <meta name="theme-color" content="#fff6ea">
+  <link rel="icon" href="./gramophone.webp">
+  <link rel="preload" href="./portrait.webp" as="image">
+  <script type="module" crossorigin src="./site.js"></script>
+  <link rel="stylesheet" crossorigin href="./index.css">
+</head>
+<body>
+  <svg class="defs" aria-hidden="true">
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+    <symbol id="flower" viewBox="0 0 80 80">
+      <path d="M29 25C23 1 52 -1 52 26C77 9 89 43 58 45C86 64 48 86 42 56C30 90 3 64 24 48C-7 49 2 18 29 25Z" fill="currentColor" stroke="#392c3c" stroke-width="4.2" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="twinkle" viewBox="0 0 82 90">
+      <path d="M26 6Q29 31 47 35Q29 39 26 67Q22 42 4 37Q23 32 26 6ZM61 42Q64 58 77 62Q63 64 61 84Q56 65 46 63Q58 59 61 42Z" fill="#ffdf58" stroke="#382638" stroke-width="4.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 32 38"><path d="M16 0Q17 17 32 18Q18 20 15 38Q14 21 0 19Q14 17 16 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 50 22"><path d="M1 12Q23 10 46 12M35 3L47 12L35 19" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></symbol>
+  </svg>
+  <header>
+    <button class="mast" data-go="0" aria-label="梢へ、返回扉页"><img src="./gramophone.webp" alt=""><img src="./lettering.svg" alt=""></button>
+    <nav aria-label="章节">
+      <button data-go="0" aria-current="page">扉页</button>
+      <button data-go="1">乙宗梢</button>
+      <button data-go="2">舞台</button>
+      <button data-record aria-haspopup="dialog">曲目</button>
+    </nav>
+  </header>
+  <main>
+    <section id="intro" class="intro" aria-label="给梢的手记">
+      <div class="stage">
+        <div class="home">
+          <div class="mint" aria-hidden="true"></div>
+          <svg class="sprig" viewBox="0 0 108 72" aria-hidden="true">
+            <path d="M37 39Q2 38 3 63Q28 64 37 39M68 38Q83 15 106 39Q91 52 68 38" fill="#68be8d"/>
+            <path d="M27 31Q18 16 34 14Q47 14 44 27Q39 37 27 31M48 10Q50 1 61 4Q71 10 63 19Q48 22 48 10M44 43Q36 24 54 24Q68 25 64 40Q56 52 44 43" fill="#ed586b"/>
+          </svg>
+          <button class="portrait" aria-label="切换梢的照片">
+            <img class="snapshot" src="./portrait.webp" alt="戴着耳机的乙宗梢">
+            <img class="autograph" src="./signature.webp" alt="乙宗梢签名">
+            <svg class="sticker blooms" viewBox="0 0 120 108" aria-hidden="true">
+              <use href="#flower" x="36" y="0" width="84" height="84" color="#ef574c"/>
+              <use href="#flower" x="0" y="50" width="51" height="51" color="#ffcd54"/>
+            </svg>
+            <svg class="sticker dazzles" viewBox="0 0 82 90" aria-hidden="true"><use href="#twinkle"/></svg>
+            <span aria-hidden="true" class="photo-number">01 / 03</span>
+          </button>
+          <div class="address">
+            <p class="dedication"><span></span> Dear Kozue <span></span></p>
+            <h1 lang="ja"><img src="./lettering.svg" alt="梢へ、"></h1>
+            <p class="sub">写给乙宗梢与花宫初奈的应援手记</p>
+            <button class="open" data-go="1" data-play>
+              <svg viewBox="0 0 34 25" aria-hidden="true"><path d="M2 3L31 1L32 22L2 24ZM2 3L17 15L31 1M2 24L13 12M32 22L21 12" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="14" r="4" fill="#bc5062"/></svg>
+              翻开手记<svg aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+          </div>
+          <button class="imprint" data-about aria-haspopup="dialog"><img src="./gramophone.webp" alt="">非官方应援站 <span>·</span> 关于本站</button>
+        </div>
+        <div class="page" aria-hidden="true">
+          <div class="flyleaf"></div>
+          <div class="sheet">
+            <div class="paper"></div>
+            <div class="trims"></div>
+            <svg class="blossom sticker deco" viewBox="0 0 116 125" aria-hidden="true">
+              <use href="#flower" x="35" width="80" height="80" color="#f45944"/>
+              <use href="#flower" y="68" width="54" height="54" color="#ffbb36"/>
+            </svg>
+            <figure class="kozue" aria-label="乙宗梢"><div class="frames"></div></figure>
+            <div class="identity" lang="ja">
+              <div class="school">蓮ノ空女学院 <span>学生証</span></div>
+              <article class="card" aria-label="乙宗梢的档案">
+                <div class="card-rows"></div>
+              </article>
+              <div class="signed">
+                <img class="sign" src="./signature.webp" alt="乙宗梢签名">
+                <div class="marks" aria-label="スリーズブーケ">
+                  <img class="deco" src="./rabbit.webp" alt="日野下花帆">
+                  <img class="deco" src="./gramophone.webp" alt="乙宗梢">
+                  <img class="deco" src="./crane.webp" alt="百生吟子">
+                </div>
+              </div>
+            </div>
+            <p class="greeting" lang="ja"></p>
+            <svg class="shine sticker deco" aria-hidden="true" viewBox="0 0 82 90"><use href="#twinkle"/></svg>
+            <button class="expand" data-go="1" aria-label="重新查看乙宗梢档案"></button>
+          </div>
+          <button class="stub" data-record aria-label="打开眩耀夜行唱片页">
+            <span>スリーズブーケ<small>Cerise Bouquet</small></span><i></i><b>♬</b>
+          </button>
+          <aside class="dance" aria-label="日野下花帆与乙宗梢的双人舞">
+            <svg class="constellation" viewBox="0 0 600 540" aria-hidden="true">
+              <g fill="#da9d39"><use href="#spark" x="22" y="102" width="22" height="32"/><use href="#spark" x="46" y="87" width="13" height="17"/><use href="#spark" x="522" y="306" width="20" height="28"/><use href="#spark" x="551" y="291" width="11" height="17"/></g>
+              <g fill="none" stroke-linecap="round" stroke-width="1.6">
+                <path stroke="#bb7890" d="M17 338C110 423 360 292 225 298S132 440 583 344" opacity=".65"/>
+                <path stroke="#ce9950" d="M8 169L48 130L69 151L119 117" stroke-dasharray="2 6"/>
+                <path transform="translate(-74 48)" stroke="#79628d" d="M493 127q8 -4 6 -11l-5 -32 22 -11 6 35M496 90l20 -10"/>
+              </g>
+              <g transform="translate(-74 48)" fill="#79628d"><ellipse cx="492" cy="124" rx="7" ry="5"/><ellipse cx="516" cy="110" rx="7" ry="5"/></g>
+            </svg>
+            <div class="dance-clip" role="img" aria-label="花帆与梢跳《眩耀夜行》">
+              <i></i><i></i><div class="cels"></div>
+            </div>
+            <div class="caption">
+              <button class="toggle" aria-label="暂停舞蹈"><span></span></button>
+              <button class="song" data-record lang="ja">眩耀夜行<small>スリーズブーケ</small></button>
+            </div>
+          </aside>
+          <button class="next-hint" data-go="2" aria-label="观看双人舞">去看双人舞 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div class="page-edge"></div>
+      </div>
+    </section>
+    <!-- The walk, full playlist, letter and gallery remain unpublished until they have content. -->
+  </main>
+  <dialog id="record" aria-labelledby="record-title">
+    <button class="close" aria-label="关闭">×</button>
+    <img class="jacket" src="./record.webp" loading="lazy" alt="眩耀夜行 封面">
+    <div class="liner">
+      <small>Cerise Bouquet</small>
+      <h2 id="record-title" lang="ja">眩耀夜行</h2>
+      <p lang="ja">スリーズブーケ</p>
+      <p>日野下花帆　×　乙宗梢</p>
+      <button class="open" data-watch>看双人舞 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="close" aria-label="关闭">×</button>
+    <div class="liner">
+      <small>A letter to Kozue</small>
+      <h2 id="about-title">关于这本手记</h2>
+      <p>这是一本写给乙宗梢与花宫初奈的私人应援手记。翻开扉页，看梢写下自己的名字，再和花帆一起跳《眩耀夜行》。</p>
+      <p>本站为非官方粉丝作品。扉页与转身取自《メタモルフォーゼ》，双人舞重绘使用了 AI 辅助。角色、标志与唱片封面的权利归原权利人所有。</p>
+    </div>
+  </dialog>
+</body>
+</html>
