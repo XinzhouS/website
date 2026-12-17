@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 960" fill="#b34e4e">
+ <title>蓮ノ空女学院 · 06.15 · KANAZAWA</title>
+ <!-- Traced in the 4x, deskewed 01:15.800 frame. Keep the spaces between
+      ink lines transparent, including the gaps across the lotus band. -->
+ <defs>
+  <path id="spark" d="M0-28C4-7 6-5 29 0C7 5 5 8 0 28C-4 9-7 5-28 0C-7-5-5-7 0-28Z"/>
+  <path id="rim" d="M0-219C22-219 32-207 54-201S91-201 109.5-189.66C128-179 131-163 147-147S179-128 189.66-109.5C201-91 195-76 201-54S219-22 219 0C219 22 207 32 201 54S201 91 189.66 109.5C179 128 163 131 147 147S128 179 109.5 189.66C91 201 76 195 54 201S22 219 0 219C-22 219-32 207-54 201S-91 201-109.5 189.66C-128 179-131 163-147 147S-179 128-189.66 109.5C-201 91-195 76-201 54S-219 22-219 0C-219-22-207-32-201-54S-201-91-189.66-109.5C-179-128-163-131-147-147S-128-179-109.5-189.66C-91-201-76-195-54-201S-22-219 0-219Z"/>
+  <path id="leaves" d="M0-97Q-20-98-24-121Q-5-119 0-100Q5-119 24-121Q20-98 0-97Z"/>
+  <g id="floret">
+   <path d="M0-151Q-38-153-35-179Q-27-181-20-178L-21-190L-10-188L0-201L10-188L21-190L20-178Q27-181 35-179Q38-153 0-151Z" fill="black" stroke="black" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M-2-152Q-30-152-31-176Q-8-173-2-152ZM2-152Q30-152 31-176Q8-173 2-152ZM0-161Q-11-175 0-188Q11-175 0-161ZM-15-186L-9-182L-11-175L-16-178ZM15-186L9-182L11-175L16-178Z" fill="white"/>
+  </g>
+  <g id="lotus" fill="white">
+   <path d="M136 0Q138-45 183-41L179-26L193-26L188-13L205 0L188 13L193 26L179 26L183 41Q138 45 136 0Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M141-4Q143-33 177-37Q168-7 141-4ZM141 4Q143 33 177 37Q168 7 141 4ZM151 0Q177-17 195 0Q177 17 151 0ZM174-12L185-22L184-13ZM174 12L185 22L184 13Z" fill="black"/>
+  </g>
+  <g id="divisions" stroke="black" stroke-width="5">
+   <path d="M-80-187L-66-154M-143-143L-118-118M-187-80L-154-66"/>
+  </g>
+  <mask id="print" maskUnits="userSpaceOnUse" x="-230" y="-230" width="460" height="460">
+   <g fill="none" stroke="white">
+    <use xlink:href="#rim" stroke-width="6"/>
+    <use xlink:href="#rim" transform="scale(.865)" stroke-width="30"/>
+    <use xlink:href="#rim" transform="scale(.752)" stroke-width="5.2"/>
+    <use xlink:href="#rim" transform="scale(.716)" stroke-width="3.6"/>
+    <use xlink:href="#rim" transform="scale(.65)" stroke-width="7.8" stroke-linecap="round" stroke-dasharray=".2 21.44"/>
+   </g>
+   <use xlink:href="#divisions"/>
+   <use xlink:href="#divisions" transform="rotate(90)"/>
+   <use xlink:href="#divisions" transform="rotate(180)"/>
+   <use xlink:href="#divisions" transform="rotate(270)"/>
+   <use xlink:href="#lotus"/>
+   <use xlink:href="#lotus" transform="rotate(180)"/>
+   <use xlink:href="#floret"/>
+   <use xlink:href="#floret" transform="rotate(180)"/>
+  </mask>
+  <path id="A" fill-rule="evenodd" d="M-31 24L-24 21L-4-25H4L25 21L31 23V27H3V23L10 21L6 10H-13L-17 21L-9 23V27H-31ZM-10 4H4L-3-13Z"/>
+ </defs>
+ <g transform="rotate(10.5 480 480)">
+  <g fill="none" stroke="#b1514c">
+   <circle cx="482" cy="481" r="431" stroke-width="13"/>
+   <circle cx="482" cy="481" r="413" stroke-width="7"/>
+   <path d="M286 699H686M352 776H618" stroke-width="7.4"/>
+  </g>
+  <use xlink:href="#spark" x="238" y="348"/>
+  <use xlink:href="#spark" x="490" y="213"/>
+  <use xlink:href="#spark" x="734" y="351"/>
+  <g transform="translate(487 472) scale(.996 .979)" fill="#b34b50">
+   <rect x="-230" y="-230" width="460" height="460" mask="url(#print)"/>
+   <use xlink:href="#leaves"/>
+   <use xlink:href="#leaves" transform="rotate(90)"/>
+   <use xlink:href="#leaves" transform="rotate(180)"/>
+   <use xlink:href="#leaves" transform="rotate(270)"/>
+   <!-- The central 蓮 is the geometric crest lettering, not the Mincho in the address. -->
+   <g fill="none" stroke="#b34b50" stroke-width="14" stroke-linejoin="round" stroke-linecap="square">
+    <path d="M-83-73H90M-51-82V-60M61-82V-60M-25-40H82M26-48V58M-17-18H71V23H-17ZM-14 2H69M-26 45H82"/>
+    <path d="M-76-41L-56-24M-79 1H-55V55L-34 77H91M-55 55L-81 78"/>
+   </g>
+  </g>
+  <!-- Curved school legend. Outlines keep the same type on all devices. -->
+  <g fill="#ae4a49">
+   <g transform="translate(251 227) rotate(-41)">
+    <path d="M-43-35H-25V-43L-13-41L-14-35H12V-43L25-41L23-35H31L37-41L45-34V-30H23V-25H12V-30H-14V-25H-25V-30H-42ZM-40-22Q-21-20-27-8Q-31-4-35-10Z"/>
+    <path fill-rule="evenodd" d="M4-26H16V-20H26L33-26L42-19V-15H16V-10H26L31-14L39-9L37-6V13H26V11H16V17H30L35 12L44 18V22H16V30H4V22H-18V17H4V11H-6V13H-16V-13L-5-10H4V-15H-18V-20H4ZM-6-6V-2H4V-6ZM16-6V-2H26V-6ZM-6 2V7H4V2ZM16 2V7H26V2Z"/>
+    <path d="M-44-1H-33L-29-5L-20 1L-23 5V24Q-16 34 12 31L45 28L40 40Q-14 45-27 30L-38 44L-46 33L-34 25V4H-44Z"/>
+   </g>
+   <path d="M321 133Q334 123 349 134L344 140Q345 190 314 216L311 213Q334 172 330 139Z"/>
+   <g transform="translate(425 132) rotate(-10)">
+    <path d="M-9-44L7-41L4-38V-30H28L34-36L46-24L39-22L26-12L24-14L28-25H16V-13Q16-8 21-8H30L34-18H36L37-10Q48-5 35-1H16Q4-1 5-11V-25H-5Q-8-1-43 2L-43-1Q-20-10-18-25H-32Q-33-7-44-12Q-48-16-42-22L-35-35L-32-30H-6Z"/>
+    <path d="M-35 7H21L29 0L38 8V12H6V32H26L33 24L45 33V37H-43V32H-7V12H-35Z"/>
+   </g>
+   <g transform="translate(539 130) rotate(10)">
+    <path fill-rule="evenodd" d="M-14-43L3-39L-2-34L-8-20H25L32-28L45-19V-15H25Q22 6 13 17Q37 25 39 36Q37 46 27 39Q16 29 5 24Q-10 38-43 42L-44 39Q-20 31-5 19L-22 12L-26 17L-38 13Q-28-2-23-15H-44V-20H-21ZM-10-15L-20 7L1 12Q9 2 11-15Z"/>
+   </g>
+   <g transform="translate(645 161) rotate(26)">
+    <path d="M-36-36Q-13-32-19-21Q-25-14-28-25L-38-34ZM-14-42Q7-38 4-24Q-4-17-7-29ZM14-20L24-43L39-37L33-33L20-20H31L36-26L47-15L41-12L30-3L27-4L30-15H-32Q-32 2-43-2Q-48-7-42-13L-36-25L-33-20Z"/>
+    <path d="M-26-10H13L19-15L30-6L23-3L6 6V12H26L33 4L45 13V17H6V31Q5 44-13 44Q-14 36-27 33V30L-7 31V17H-43V12H-7V1L0 2L10-5H-26Z"/>
+   </g>
+   <g transform="translate(732 225) rotate(44)">
+    <path fill-rule="evenodd" d="M-42-42L-30-38H-22L-16-44L-6-35L-11-31L-22-11Q-1 7-16 23L-27 25L-31 16V42L-42 45ZM-31-33V14Q-16 18-27-10L-22-33Z"/>
+    <path d="M8-45L22-43L19-39V-32H31L35-37L45-28L33-18H30L31-27H-4Q-4-13-13-16Q-17-20-12-25L-8-36L-5-32H8ZM-4-15H19L25-21L35-14V-10H-4ZM-11 1H28L34-5L45 2V6H26V29Q27 34 34 31L39 15H42V30Q51 40 35 41H23Q14 41 14 30V6H8Q9 38-20 44L-22 41Q-3 30-4 6H-11Z"/>
+   </g>
+  </g>
+  <!-- Date and place -->
+  <g fill="#ae4c4b" transform="translate(486 737)">
+   <path fill-rule="evenodd" d="M-91-25C-66-25-66 26-91 26C-116 26-116-25-91-25ZM-91-20C-100-20-100 21-91 21C-82 21-82-20-91-20ZM-24-26V-22Q-42-18-44-4C-12-19-14 27-37 26C-67 26-61-23-24-26ZM-45 2Q-44 23-36 21C-27 20-27-6-45 2Z"/>
+   <circle cx="4" cy="19" r="6.5"/>
+   <path d="M24-19L42-25H45V18L53 21V25H22V21L32 18V-14L24-15ZM80-25Q98-20 111-25L108-15H83L82-4C108-18 118 17 96 25Q80 29 74 19C71 11 84 10 85 17Q90 27 96 16C102-3 90-5 77 1Z"/>
+  </g>
+  <g transform="translate(482 481)">
+   <path transform="rotate(38) translate(0 361)" d="M-28-25H-3V-21L-10-19V-2L9-19L3-21V-25H26V-21L19-19L1-4L23 21L29 23V27H1V23L7 21L-10 1V21L-3 23V27H-28V23L-22 21V-19L-28-21Z"/>
+   <use xlink:href="#A" transform="rotate(27) translate(0 361)"/>
+   <path transform="rotate(16) translate(0 361)" d="M-29-25H-11L14 7V-19L7-21V-25H28V-21L22-19V27H15L-15-12V21L-8 23V27H-29V23L-22 21V-19L-29-21Z"/>
+   <use xlink:href="#A" transform="rotate(5.5) translate(0 361)"/>
+   <path transform="rotate(-5) translate(0 361)" d="M-21-25H22V-20L-10 21H14L19 9H23L22 27H-24V21L8-19H-13L-18-8H-22Z"/>
+   <use xlink:href="#A" transform="rotate(-15.5) translate(0 361)"/>
+   <path transform="rotate(-27) translate(0 361)" d="M-36-25H-13V-21L-17-19L-8 8L-2-9L-5-19L-9-21V-25H13V-21L8-19L17 8L25-19L19-21V-25H39V-21L33-19L17 27H10L1 1L-8 27H-15L-30-19L-36-21Z"/>
+   <use xlink:href="#A" transform="rotate(-38.5) translate(0 361)"/>
+  </g>
+ </g>
+</svg>
